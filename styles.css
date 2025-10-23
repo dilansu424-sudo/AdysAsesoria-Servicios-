@@ -1,0 +1,156 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0; 
+    background-color: #f4f4f4; /* Mantiene el fondo claro del resto de la página */
+}
+
+/* ESTILOS AÑADIDOS PARA EL BRANDING */
+.header-branding {
+    /* *** REGLAS PARA EL FONDO DE MADERA *** */
+    background-image: url('background.jpg');
+    background-repeat: repeat; /* << ESTO HACE QUE LA IMAGEN SE REPITA */
+    background-size: auto; /* Mantiene el tamaño original de la imagen */
+    /* *************************************** */
+    
+    padding: 30px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.container-branding {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#main-title {
+    /* Tipografía: Sans-serif gruesa y de alto impacto */
+    font-family: 'Impact', 'Oswald', 'Bebas Neue', sans-serif;
+    font-size: 5em; 
+    color: #FFB800; 
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    line-height: 1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+#subtitle {
+    /* Tipografía: Serif limpia y espaciada */
+    font-family: 'Lora', 'Merriweather', serif;
+    font-size: 1.5em; 
+    color: #FFFFFF; 
+    margin-top: 5px;
+    letter-spacing: 3px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+/* FIN DE ESTILOS DE BRANDING */
+
+/* (El resto de los estilos .container, h1, .months, etc., permanece igual) */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    border: 1px solid #ddd;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.year-section {
+    margin-bottom: 25px;
+}
+
+.year-section h2 {
+    color: #444;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.months {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.month-input {
+    display: flex;
+    flex-direction: column;
+}
+
+.month-input label {
+    color: #555;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.month-input input {
+    padding: 10px;
+    border: 2px solid #007bff;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.month-input input:focus {
+    border-color: #0056b3;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-top: 25px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#result {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #007bff;
+    background: rgba(0, 123, 255, 0.1);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .months {
+        grid-template-columns: 1fr;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    .container {
+        padding: 15px;
+    }
+    #main-title {
+        font-size: 3em;
+    }
+}
